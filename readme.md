@@ -101,3 +101,32 @@
 
 <input type="checkbox" id="vitoria-item" />
 <label for="vitoria-item">Ao final, vence quem acumulou mais pontos</label>
+
+<hr>
+
+<h2>🚀 Execução do Projeto</h2>
+
+<p>Para executar o projeto localmente:</p>
+
+<pre>
+git clone https://github.com/carolinayumifujii/mario-kart-nodejs.git
+cd mario-kart-nodejs
+node src/index.js
+</pre>
+
+<h2>📌 Implementação</h2>
+
+<ul>
+  <li>Simulação completa da corrida com 5 rodadas</li>
+  <li>Sorteio dinâmico de blocos (RETA, CURVA, CONFRONTO)</li>
+  <li>Cálculo de atributos com dado de 6 lados</li>
+  <li>Controle para evitar pontuação negativa</li>
+  <li>Declaração automática do vencedor</li>
+</ul>
+
+<h2>👩🏻‍💻 Autora</h2>
+
+<p>
+Desenvolvido por <b>Carolina Yumi Fujii</b><br>
+Projeto realizado como parte da formação Node.js na DIO.
+</p>
