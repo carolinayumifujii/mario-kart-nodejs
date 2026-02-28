@@ -130,3 +130,17 @@ node src/index.js
 Desenvolvido por <b>Carolina Yumi Fujii</b><br>
 Projeto realizado como parte da formação Node.js na DIO.
 </p>
+
+<hr>
+
+<h2>📜 Certificados da Formação - DIO</h2>
+
+<p>Os certificados obtidos durante a formação estão disponíveis abaixo:</p>
+
+<ul>
+  <li><a href="./certificados/MDT3KJ3Y.pdf" target="_blank">Certificado 1</a></li>
+  <li><a href="./certificados/NGYHLJQJ.pdf" target="_blank">Certificado 2</a></li>
+  <li><a href="./certificados/PSJODJAA.pdf" target="_blank">Certificado 3</a></li>
+  <li><a href="./certificados/R6UQTZ8H.pdf" target="_blank">Certificado 4</a></li>
+  <li><a href="./certificados/VYH4CRGD.pdf" target="_blank">Certificado 5</a></li>
+</ul>
